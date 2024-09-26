@@ -21,6 +21,12 @@ Feel free to check out my [GitHub profile](https://github.com/enricollen) for mo
 **Bachelor’s Degree:** Computer Engineering  
 **University:** University of Pisa, 2017-2021  
 
+## 💼 Work Experience
+**Role**: AI Engineer   
+**Company**: Helaglobe  
+**Location**: Florence  
+**Duration**: September 2024 – Present  
+
 ## 📄 CV
 
 You can download my CV in PDF format by clicking the link below:
