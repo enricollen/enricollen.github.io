@@ -3,7 +3,7 @@ title: 🇮🇹🔎 Setaccio - A Small Italian Reranker Trained on Native Data
 date: 2026-12-04 12:00 +0100
 categories: [Personal Projects, Setaccio - Italian Reranker]
 tags: [NLP, Information Retrieval, Reranker, Cross-Encoder, RAG, Hugging Face, Knowledge Distillation]
-image: /assets/img/posts/setaccio/banner.jpg
+image: /assets/img/posts/setaccio/banner_nonna.jpg
 ---
 
 a few days ago I released **[Nostrano](/posts/Nostrano-Native-Italian-Retrieval-Data/)**, a retrieval dataset built from texts originally written in Italian. a dataset is only half the story, though: the obvious next step was to train something useful on it.
