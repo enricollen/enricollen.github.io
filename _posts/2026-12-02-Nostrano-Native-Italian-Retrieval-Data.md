@@ -3,7 +3,6 @@ title: 🇮🇹🫒 Nostrano - Native Italian Data for Retrieval and RAG
 date: 2026-12-02 11:00 +0100
 categories: [Personal Projects, Nostrano - Native Italian Retrieval Data]
 tags: [NLP, Information Retrieval, Dataset, Synthetic Data, RAG, Hugging Face, Knowledge Distillation]
-mermaid: true
 image: /assets/img/posts/nostrano/banner_mercato.jpg
 ---
 
@@ -33,17 +32,10 @@ A and B are training data for embedding models, ColBERT models and rerankers. C 
 
 ## 🛠️ How It Was Built
 
-```mermaid
-flowchart LR
-  W[Italian Wikipedia] --> P[33,617 Italian passages]
-  N[Normattiva open data] --> P
-  P --> G[Qwen 3.8 27B<br/>local generation]
-  G --> M[BM25 + Qwen3-Embedding-8B<br/>candidate mining]
-  M --> T[Nemotron-3.5-Rerank-8B<br/>teacher scores]
-  T --> F[quality filters]
-  F --> S[document-level splits]
-  S --> R[test review]
-```
+<div align="center">
+  <img src="../assets/img/posts/nostrano/pipeline.png" alt="Nostrano pipeline: corpus, generation with Qwen 3.8 27B, filters, hard-negative mining with BM25, Qwen3-Embedding-8B, bge-reranker-v2-m3 and Nemotron-3.5-Rerank-8B, and the four subsets A, B, C, D" style="width:100%; max-width:900px;">
+  <br><em>A and B go through the cascade that mines and scores the hard negatives; D is judged by Qwen on the mined candidates; the conversations (C) skip the mining.</em>
+</div>
 
 **generation.** every passage goes to **Qwen 3.8 27B**, quantized and served locally with llama.cpp, with thinking off and output constrained to a JSON schema. for each passage it writes two retrieval questions of different types and one reasoning question with explanation and answer. conversations are built from two consecutive passages of the same document. each call draws one of 14 personas — citizen, lawyer, accountant, student, tourist and so on — to vary style and vocabulary.
 

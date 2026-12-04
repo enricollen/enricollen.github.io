@@ -92,6 +92,11 @@ measured on the same 5,000 query–passage pairs, same batch size for every mode
 
 on CPU it's **2.3× faster than bge-reranker-v2-m3** and 4.7× faster than Qwen3-Reranker-0.6B. one thing I didn't expect: on GPU it's only as fast as Horizon base, despite having half the parameters. the CPU times add up because each query means 50 full model passes over passages that are often a few hundred tokens long.
 
+<div align="center">
+  <img src="../assets/img/posts/setaccio/quality_vs_cpu.png" alt="mean nDCG@10 on four public Italian benchmarks against CPU seconds to rerank 50 candidates, for every reranker tested" style="width:100%; max-width:900px;">
+  <br><em>quality against CPU cost for every reranker I tested. the dashed line is the best quality you can get at each CPU budget, and Setaccio sits on it. models above 650M parameters weren't timed on CPU, so they're shown on the right by quality only.</em>
+</div>
+
 ## 🖥️ Try It
 
 the **[demo on Hugging Face Spaces](https://huggingface.co/spaces/enricollen/Setaccio-demo)** runs entirely in your browser, with an INT8 version of the model: nothing you type is sent to a server. pick an example or write your own passages, rerank them, and open "Come nasce il punteggio" to see the exact tokens the model reads, whether anything was truncated, and the raw score.
