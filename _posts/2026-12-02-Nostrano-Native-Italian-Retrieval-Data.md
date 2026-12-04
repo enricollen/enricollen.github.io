@@ -4,7 +4,7 @@ date: 2026-12-02 11:00 +0100
 categories: [Personal Projects, Nostrano - Native Italian Retrieval Data]
 tags: [NLP, Information Retrieval, Dataset, Synthetic Data, RAG, Hugging Face, Knowledge Distillation]
 mermaid: true
-image: /assets/img/posts/nostrano/banner.jpg
+image: /assets/img/posts/nostrano/banner_mercato.jpg
 ---
 
 after training [ItColBERT](/posts/ItColBERT-Italian-Late-Interaction-Retriever/), one thing kept bothering me: almost every Italian retrieval dataset I could train on was **translated from English**. MS MARCO in Italian, BEIR in Italian, fine-tuning collections in Italian — all machine translations of queries and documents that were born in another language, about another country.
