@@ -24,10 +24,10 @@ on top of that corpus there are four subsets, each one aimed at a different part
 
 | Subset | What it contains | Size |
 |---|---|---|
-| **A. Retrieval** | simple questions, their positive passage, 10 hard negatives and teacher scores | 59,828 queries |
-| **B. Reasoning** | questions linked to the passage by one logical step — implication, concrete case, comparison, calculation — with explanation and answer | 12,403 queries |
+| **A. Retrieval** | simple questions, their positive passage, 10 hard negatives and teacher scores | 59,815 queries |
+| **B. Reasoning** | questions linked to the passage by one logical step — implication, concrete case, comparison, calculation — with explanation and answer | 12,371 queries |
 | **C. Conversations** | three-turn dialogues with context-dependent questions, their full rewrite and per-turn dependency signals | 7,571 conversations |
-| **D. Decisions** | relevance 0–3, "contains the answer" and "none answers" labels over 10 candidates | 9,997 queries |
+| **D. Decisions** | relevance 0–3, "contains the answer" and "none answers" labels over 10 candidates | 9,996 queries |
 
 A and B are training data for embedding models, ColBERT models and rerankers. C and D are, to my knowledge, the first native Italian resources of their kind: I'm publishing them as benchmarks and resources, without claiming yet that they improve training.
 
