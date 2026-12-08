@@ -10,7 +10,7 @@ after training [ItColBERT](/posts/ItColBERT-Italian-Late-Interaction-Retriever/)
 
 translated data works, but it carries English topics, English phrasing and translation artefacts. so I wanted to see what happens with data that is Italian from the start: Italian texts, questions written in Italian, and relevance labels from a strong teacher.
 
-the result is **Nostrano** ("homegrown" in Italian): a dataset for Italian retrieval and RAG, built entirely on one RTX 3090 at home.
+the result is **Nostrano** ("homegrown" in Italian): a dataset for Italian retrieval and RAG, built entirely on one RTX 3090 at home. the write-up is also a paper, together with the reranker trained on it: **[Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It](https://arxiv.org/abs/2612.08384)** ([arXiv:2612.08384](https://arxiv.org/abs/2612.08384)).
 
 ## 🧺 What's Inside
 
@@ -99,6 +99,7 @@ the next version will add **practical legal cases** — questions that describe 
 
 ## 🔗 Links
 
+- 📄 Paper: **[Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It](https://arxiv.org/abs/2612.08384)** — Nello, E. (2026). arXiv:2612.08384. [doi:10.48550/arXiv.2612.08384](https://doi.org/10.48550/arXiv.2612.08384)
 - 🤗 Dataset: **[huggingface.co/datasets/enricollen/nostrano](https://huggingface.co/datasets/enricollen/nostrano)** — data, dataset card, quality report and licenses
 - 🐙 Code: **[github.com/enricollen/nostrano](https://github.com/enricollen/nostrano)** — the full pipeline, prompts, filters and comparison results (a star ⭐ is always appreciated)
 - 🔎 Reranker trained on it: **[huggingface.co/enricollen/setaccio-reranker-base](https://huggingface.co/enricollen/setaccio-reranker-base)**
