@@ -8,7 +8,7 @@ image: /assets/img/posts/setaccio/banner_nonna.jpg
 
 a few days ago I released **[Nostrano](/posts/Nostrano-Native-Italian-Retrieval-Data/)**, a retrieval dataset built from texts originally written in Italian. a dataset is only half the story, though: the obvious next step was to train something useful on it.
 
-this is **Setaccio** ("sieve" in Italian): a **135M-parameter cross-encoder reranker for Italian**, trained only on Nostrano. it takes the candidates of a first-stage retriever — BM25, an embedding model, or both — and sifts them, putting the passages that actually answer the question on top.
+this is **Setaccio** ("sieve" in Italian): a **135M-parameter cross-encoder reranker for Italian**, trained only on Nostrano. it takes the candidates of a first-stage retriever — BM25, an embedding model, or both — and sifts them, putting the passages that actually answer the question on top. dataset and reranker are described together in the paper **[Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It](https://arxiv.org/abs/2612.08384)** ([arXiv:2612.08384](https://arxiv.org/abs/2612.08384)).
 
 you can try it right now in the browser: **[Setaccio demo](https://huggingface.co/spaces/enricollen/Setaccio-demo)**.
 
@@ -146,6 +146,7 @@ scores are only meant to order passages for the same query — they're not calib
 
 ## 🔗 Links
 
+- 📄 Paper: **[Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It](https://arxiv.org/abs/2612.08384)** — Nello, E. (2026). arXiv:2612.08384. [doi:10.48550/arXiv.2612.08384](https://doi.org/10.48550/arXiv.2612.08384)
 - 🤗 Model: **[huggingface.co/enricollen/setaccio-reranker-base](https://huggingface.co/enricollen/setaccio-reranker-base)** — weights, model card, full evaluation
 - 🖥️ Demo: **[huggingface.co/spaces/enricollen/Setaccio-demo](https://huggingface.co/spaces/enricollen/Setaccio-demo)**
 - 🫒 Training data: **[huggingface.co/datasets/enricollen/nostrano](https://huggingface.co/datasets/enricollen/nostrano)**
