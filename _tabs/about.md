@@ -38,9 +38,19 @@ Feel free to check out my <a href="https://github.com/enricollen" target="_blank
 
 ## 📄 CV
 
-You can download my CV in PDF format by clicking the link below:
+My CV is available on request. Leave your details below and I'll send it to you by email.
 
-- <a href="../assets/CV.pdf" download target="_blank" rel="noopener noreferrer">Download CV</a>
+<form action="https://api.web3forms.com/submit" method="POST" id="cv-request-form">
+  <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+  <input type="hidden" name="subject" value="CV request from enricollen.github.io">
+  <input type="hidden" name="from_name" value="Website CV request">
+  <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
+  <div class="mb-3"><input class="form-control" type="text" name="name" placeholder="Name" required></div>
+  <div class="mb-3"><input class="form-control" type="email" name="email" placeholder="Email" required></div>
+  <div class="mb-3"><input class="form-control" type="text" name="company" placeholder="Company / Organization" required></div>
+  <div class="mb-3"><textarea class="form-control" name="message" rows="3" placeholder="Message (optional)"></textarea></div>
+  <button type="submit" class="btn btn-primary">Request CV</button>
+</form>
 
 ## 📬 Contact Information
 

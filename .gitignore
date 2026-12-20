@@ -24,3 +24,7 @@ package-lock.json
 _sass/dist
 assets/js/dist
 local_deploy.txt
+
+# CV is available on request only
+assets/CV.pdf
+assets/CV.docx
