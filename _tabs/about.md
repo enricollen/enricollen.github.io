@@ -11,6 +11,9 @@ description: >-
 <!-- > Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
  {: .prompt-tip }-->
 
+<style>
+a.img-link:has(> img[src$="avatar.jpg"])::before { display: none; }
+</style>
 <img src="../assets/img/avatar.jpg" alt="Enrico Nello presenting the AI-Augmented Delphi poster at the Spoke 9 congress" width="200" height="240" loading="eager" decoding="async">
 
 Hello there! I'm Enrico Nello, a Computer Engineer with MSc degree in Artificial Intelligence & Data Engineering. I've had a passion for computing since my youth, which has shaped my academic paths until now. When I'm not geeking out 💻, I'm really into wildlife photography (check out some of my shots <a href="https://www.juzaphoto.com/me.php?l=it&p=224911" target="_blank" rel="noopener noreferrer">here</a>)📸 and surfing 🏄‍♂️, hobbies that refresh my mind and enhance my creativity.
