@@ -38,8 +38,10 @@ Feel free to check out my <a href="https://github.com/enricollen" target="_blank
 
 ## 📄 CV
 
-My CV is available on request. Leave your details below and I'll send it to you by email.
+My CV is available on request. Click the button below, leave your details and I'll send it to you by email.
 
+<details id="cv-request">
+<summary class="btn btn-primary mb-3">Request CV</summary>
 <form action="https://api.web3forms.com/submit" method="POST" id="cv-request-form">
   <input type="hidden" name="access_key" value="9804d8b9-18c9-4b74-87b8-5be6475aa2d6">
   <input type="hidden" name="subject" value="CV request from enricollen.github.io">
@@ -49,8 +51,9 @@ My CV is available on request. Leave your details below and I'll send it to you 
   <div class="mb-3"><input class="form-control" type="email" name="email" placeholder="Email" required></div>
   <div class="mb-3"><input class="form-control" type="text" name="company" placeholder="Company / Organization" required></div>
   <div class="mb-3"><textarea class="form-control" name="message" rows="3" placeholder="Message (optional)"></textarea></div>
-  <button type="submit" class="btn btn-primary">Request CV</button>
+  <button type="submit" class="btn btn-primary">Send request</button>
 </form>
+</details>
 
 ## 📬 Contact Information
 
