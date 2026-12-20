@@ -29,8 +29,8 @@ Feel free to check out my <a href="https://github.com/enricollen" target="_blank
 **University:** University of Pisa, 2017-2021  
 
 ## 💼 Work Experience
-**Role**: AI Engineer   
-**Company**: <a href="https://extrared.it/" target="_blank" rel="noopener noreferrer">ExtraRed</a>   
+**Role**: AI Tech Lead (since October 2026) — previously AI Engineer (January 2026 – October 2026)   
+**Company**: <a href="https://extrared.it/" target="_blank" rel="noopener noreferrer">ExtraRed</a> <a href="https://www.eng.it/" target="_blank" rel="noopener noreferrer">(Engineering)</a>   
 **Location**: Pisa  
 **Duration**: January 2026 – Present
 
