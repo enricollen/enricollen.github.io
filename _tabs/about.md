@@ -41,7 +41,7 @@ Feel free to check out my <a href="https://github.com/enricollen" target="_blank
 My CV is available on request. Leave your details below and I'll send it to you by email.
 
 <form action="https://api.web3forms.com/submit" method="POST" id="cv-request-form">
-  <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+  <input type="hidden" name="access_key" value="9804d8b9-18c9-4b74-87b8-5be6475aa2d6">
   <input type="hidden" name="subject" value="CV request from enricollen.github.io">
   <input type="hidden" name="from_name" value="Website CV request">
   <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
