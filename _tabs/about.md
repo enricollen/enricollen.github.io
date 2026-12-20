@@ -53,7 +53,39 @@ My CV is available on request. Click the button below, leave your details and I'
   <div class="mb-3"><textarea class="form-control" name="message" rows="3" placeholder="Message (optional)"></textarea></div>
   <button type="submit" class="btn btn-primary">Send request</button>
 </form>
+<p id="cv-request-status" class="mt-3" role="status" hidden></p>
 </details>
+<script>
+document.getElementById('cv-request-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var form = e.target;
+  var button = form.querySelector('button[type="submit"]');
+  var status = document.getElementById('cv-request-status');
+  button.disabled = true;
+  status.hidden = true;
+  fetch(form.action, {
+    method: 'POST',
+    headers: { 'Accept': 'application/json' },
+    body: new FormData(form)
+  })
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      if (data.success) {
+        form.hidden = true;
+        status.textContent = '✅ Thanks! Your request has been sent, I will get back to you by email soon.';
+      } else {
+        button.disabled = false;
+        status.textContent = '❌ Something went wrong. Please try again or email me directly.';
+      }
+      status.hidden = false;
+    })
+    .catch(function () {
+      button.disabled = false;
+      status.textContent = '❌ Something went wrong. Please try again or email me directly.';
+      status.hidden = false;
+    });
+});
+</script>
 
 ## 📬 Contact Information
 
